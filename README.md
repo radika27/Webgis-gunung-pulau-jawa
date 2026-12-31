@@ -1,6 +1,6 @@
 # Atlas Gunung Jawa
 
-WebGIS statis berisi 62 gunung di Pulau Jawa: status aktivitas gunung api dari MAGMA Indonesia, jalur pendakian **dibagi per via** dari Bank Data Astacala, profil elevasi tiap via, dan foto berlisensi bebas.
+WebGIS statis berisi 62 gunung di Pulau Jawa: status aktivitas gunung api dari MAGMA Indonesia, jalur pendakian **dibagi per via**, profil elevasi tiap via, dan foto berlisensi bebas.
 
 Demo: https://radika27.github.io/Webgis-gunung-pulau-jawa/
 
@@ -28,7 +28,7 @@ img/gunung/                        foto WebP (960 px) + thumbnail
 3d/gunung.html                     tampilan 3D (three.js di vendor/)
 3d/studio.js, poster.js, cetak.js  alat studio: jalur, tampilan, ekspor, poster, cetak 3D
 tools/katalog.py                   deskripsi, status MAGMA, tinggi (diedit manual)
-tools/olah_jalur.py                GPX Astacala → GeoJSON per via (+ elevasi Copernicus DEM)
+tools/olah_jalur.py                GPX → GeoJSON per via (+ elevasi Copernicus DEM)
 tools/bangun_data.py               katalog + Wikidata + foto → data/gunung.json
 ```
 
@@ -41,7 +41,7 @@ tools/bangun_data.py               katalog + Wikidata + foto → data/gunung.jso
 
 ## Keterbatasan
 
-- Track Astacala adalah rekaman GPS anggota, bukan jalur resmi. Sebagian jalur bisa sudah ditutup atau dipindah.
+- Jalur berasal dari rekaman GPS pendaki, bukan jalur resmi. Sebagian jalur bisa sudah ditutup atau dipindah.
 - Via resmi yang belum punya track di data: Sadarehe (Ciremai) dan Sumberwringin (Raung). Burangrang via Pintu Komando juga belum punya titik awal.
 - Status buka/tutup hanya tersedia untuk Gede–Pangrango (dari peta My Maps trackgunung).
 - 18 gunung belum punya foto berlisensi bebas: Rakutak, Kembang, Kencana, Lorokan, Pundak, Piramid, Karang, Aseupan, Parakasak, Sawal, Sagara, Karacak, Kerenceng, Pulosari, Sanggabuana, Tampomas, Ringgit, dan Baluran.
