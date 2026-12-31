@@ -18,7 +18,6 @@ HTML, CSS, JavaScript, Leaflet, Three.js, dan Python untuk pengolahan data.
 
 ## Sumber data
 
-- Status gunung api: [MAGMA Indonesia](https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas)
 - Daftar jalur: [Astacala](https://astacala.org/bank-data), [trackgunung.blogspot.com](https://trackgunung.blogspot.com/), dan [Wikiloc](https://www.wikiloc.com/)
 - Elevasi: Copernicus DEM GLO-30 dan Terrain Tiles (AWS)
 - Tinggi, koordinat, dan foto: Wikidata dan Wikimedia Commons
