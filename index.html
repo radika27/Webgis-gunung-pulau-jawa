@@ -1,72 +1,132 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-  <title>WebGIS Gunung Pulau Jawa</title>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Leaflet & Sidebar CSS -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet-sidebar-v2/css/leaflet-sidebar.min.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
-
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Atlas Gunung Jawa — Status gunung api & jalur pendakian</title>
+  <meta name="description" content="WebGIS gunung di Pulau Jawa: status aktivitas gunung api dari MAGMA Indonesia, jalur pendakian per via dari Bank Data Astacala, dan profil elevasi dari Copernicus DEM.">
+  <meta property="og:title" content="Atlas Gunung Jawa">
+  <meta property="og:description" content="Status gunung api, jalur pendakian per via, dan profil elevasi 62 gunung di Pulau Jawa.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/og.jpg">
+  <meta name="theme-color" content="#03253a">
+  <link rel="icon" href="img/logo-64.png" type="image/png">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/style.css?v=18">
 </head>
 <body>
-  <!-- Leaflet Sidebar -->
-  <div id="sidebar" class="leaflet-sidebar collapsed">
-    <!-- Sidebar tab -->
-    <div class="leaflet-sidebar-tabs">
-      <ul role="tablist">
-        <li><a href="#home" role="tab"><i class="fa fa-bars"></i></a></li>
-      </ul>
-    </div>
+  <a class="skip" href="#panel">Lompat ke daftar gunung</a>
 
-    <!-- Sidebar content -->
-    <div class="leaflet-sidebar-content">
-      <div class="leaflet-sidebar-pane" id="home">
-        <h1 class="leaflet-sidebar-header">
-          Info Gunung
-          <span class="leaflet-sidebar-close"><i class="fa fa-times"></i></span>
-        </h1>
-        <div class="gunung-image-container">
-          <img id="gunungImage" src="" alt="Foto Gunung" class="gunung-image">
+  <aside id="panel" class="panel" aria-label="Panel gunung">
+    <button id="sheetHandle" class="sheet-handle" aria-label="Buka atau tutup panel"><span></span></button>
+
+    <!-- tampilan daftar -->
+    <section id="viewList" class="view">
+      <header class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <img src="img/logo-64.png" srcset="img/logo.webp 2x" alt="" width="48" height="48">
         </div>
-        <div id="sidebarContent">
-          Klik salah satu gunung di peta untuk lihat detailnya.
+        <div>
+          <h1>Atlas Gunung Jawa</h1>
+          <p>Oleh <a href="https://www.linkedin.com/in/radhyka-galih-pranata-b78249209/" target="_blank" rel="noopener" title="LinkedIn">Radhyka Galih Pranata</a> • <a href="https://www.instagram.com/radikaaa3/" target="_blank" rel="noopener" title="Instagram">@radikaaa3</a></p>
         </div>
-        <div class="trail-list">
-          <h3>Jalur Pendakian</h3>
-          <div id="trailList"></div>
-          </div>
-        </div>
+      </header>
+
+      <div class="stats" id="stats"></div>
+
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.2 4.2-1.4 1.4-4.2-4.2A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+        <input id="cari" type="search" placeholder="Cari gunung, basecamp, kawasan…" autocomplete="off" aria-label="Cari gunung">
       </div>
+
+      <div class="filters" role="group" aria-label="Saring">
+        <div class="chips" id="fProv"></div>
+        <div class="chips" id="fStatus"></div>
+        <label class="toggle-row"><input type="checkbox" id="fJalur"> Hanya yang punya data jalur</label>
+      </div>
+
+      <div class="list-head">
+        <span id="jumlah"></span>
+        <label>Urut
+          <select id="urut" aria-label="Urutkan">
+            <option value="tinggi">Tertinggi</option>
+            <option value="status">Status aktivitas</option>
+            <option value="nama">Nama A–Z</option>
+            <option value="barat">Barat → timur</option>
+          </select>
+        </label>
+      </div>
+      <ol id="daftar" class="daftar"></ol>
+
+      <footer class="panel-foot">
+        <button class="link" id="btnTentang">Sumber data &amp; metodologi</button>
+        <span>·</span>
+        <a href="https://www.linkedin.com/in/radhyka-galih-pranata-b78249209/" target="_blank" rel="noopener">Radhyka Galih Pranata</a>
+      </footer>
+    </section>
+
+    <!-- tampilan detail -->
+    <section id="viewDetail" class="view" hidden>
+      <div class="detail-top">
+        <button class="back" id="btnKembali" aria-label="Kembali ke daftar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg> Semua gunung
+        </button>
+      </div>
+      <div id="detail"></div>
+    </section>
+  </aside>
+
+  <button id="btnPanel" class="btn-panel" aria-controls="panel" aria-expanded="true" aria-label="Sembunyikan panel" title="Sembunyikan panel">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg><span>Tampilkan panel</span>
+  </button>
+
+  <main id="map" aria-label="Peta gunung Pulau Jawa"></main>
+
+  <div id="legend" class="legend" aria-label="Legenda">
+    <h2><button type="button" id="btnLegenda" class="legend-toggle" aria-expanded="true"><span>Tingkat aktivitas <small id="tglMagma"></small></span></button></h2>
+    <ul>
+      <li><i class="lv lv4"></i>IV Awas</li>
+      <li><i class="lv lv3"></i>III Siaga</li>
+      <li><i class="lv lv2"></i>II Waspada</li>
+      <li><i class="lv lv1"></i>I Normal</li>
+      <li><i class="lv lv0"></i>Tidak dipantau</li>
+    </ul>
+    <p class="legend-note">Sumber: MAGMA Indonesia. Bukan pengganti informasi resmi.</p>
+  </div>
+
+  <output id="koordinat" class="koordinat" title="Klik kanan peta untuk menyalin atau membuka di Google Maps"></output>
+  <div id="menuPeta" class="menu-peta" role="menu" hidden>
+    <span id="menuKoord"></span>
+    <button type="button" role="menuitem" id="salinKoord">Salin koordinat</button>
+    <a role="menuitem" id="keGmaps" target="_blank" rel="noopener">Buka di Google Maps</a>
+  </div>
+
+  <div id="profilDock" class="profil-dock" hidden>
+    <div class="profil-head">
+      <strong id="profilJudul"></strong>
+      <span id="profilInfo"></span>
+      <button class="x" id="profilTutup" aria-label="Tutup profil elevasi">×</button>
     </div>
+    <div id="profil" class="profil"></div>
   </div>
 
-  <!-- Peta -->
-  <div id="map"></div>
+  <dialog id="dlgTentang" class="dlg">
+    <form method="dialog"><button class="x" aria-label="Tutup">×</button></form>
+    <div id="tentangIsi"></div>
+  </dialog>
 
-  <!-- Panel bawah -->
-  <div id="bottomBar"></div>
+  <dialog id="dlg3d" class="dlg3d" aria-labelledby="judul3d">
+    <div class="bar3d">
+      <strong id="judul3d"></strong>
+      <a id="tab3d" target="_blank" rel="noopener">Buka di tab baru</a>
+      <button type="button" class="x" id="tutup3d" aria-label="Tutup tampilan 3D">×</button>
+    </div>
+    <iframe id="bingkai3d" title="Peta 3D gunung" allow="fullscreen"></iframe>
+  </dialog>
 
-  <!-- Koordinat -->
-  <div id="coordinateDisplay"></div>
+  <noscript><p class="noscript">Aktifkan JavaScript untuk memakai peta.</p></noscript>
 
-  <!-- Author -->
-  <div id="authorInfo">
-    <a href="https://www.linkedin.com/in/radhyka-galih-pranata-b78249209/" target="_blank">Created by Radhyka</a>
-  </div>
-
-  <!-- Leaflet & Sidebar JS -->
-  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-  <script src="https://unpkg.com/leaflet-sidebar-v2/js/leaflet-sidebar.min.js"></script>
-
-  <!-- Custom JS -->
-  <script src="gunungData.js"></script>
-  <script src="gunungImages.js"></script>
-  <script src="main.js"></script>
-  <script src="loadTrails.js"></script>
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="js/app.js?v=33"></script>
 </body>
 </html>

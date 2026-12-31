@@ -1,0 +1,2081 @@
+{
+ "andong": {
+  "segmen": 7,
+  "via": [
+   [
+    "Sawit",
+    2.41,
+    436,
+    1328,
+    1721,
+    2
+   ],
+   [
+    "Pendem",
+    1.63,
+    472,
+    1280,
+    1719,
+    6
+   ],
+   [
+    "Gogik",
+    1.2,
+    281,
+    1246,
+    1506,
+    6
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 19,
+  "total_km": 7.3,
+  "basecamp": [
+   "Basecamp Gogik",
+   "Basecamp Pendem",
+   "Basecamp Sawit",
+   "Gerbang"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Alap Alap",
+    -7.38682508,
+    110.3725791,
+    1715
+   ]
+  ],
+  "kb": 17
+ },
+ "anjasmoro": {
+  "segmen": 10,
+  "via": [
+   [
+    "Cangar",
+    6.08,
+    888,
+    1726,
+    2327,
+    1
+   ],
+   [
+    "Borah",
+    5.47,
+    843,
+    1256,
+    2084,
+    1
+   ],
+   [
+    "Carangwulung",
+    4.97,
+    1125,
+    751,
+    1858,
+    1
+   ],
+   [
+    "Rejosari",
+    7.76,
+    1387,
+    455,
+    1791,
+    1
+   ],
+   [
+    "Tawang Rejo",
+    13.36,
+    1501,
+    470,
+    1552,
+    3
+   ],
+   [
+    "Galengdowo",
+    2.93,
+    691,
+    804,
+    1475,
+    1
+   ],
+   [
+    "Nawangan",
+    3.76,
+    428,
+    638,
+    1068,
+    1
+   ]
+  ],
+  "tanpa_via": 2,
+  "waypoint": 80,
+  "total_km": 50.8,
+  "basecamp": [],
+  "puncak_wpt": [
+   [
+    "Puncak Anjasmoro",
+    -7.76753582,
+    112.47913526,
+    2366
+   ],
+   [
+    "Puncak Anjasmoro",
+    -7.76753582,
+    112.47913526,
+    2366
+   ],
+   [
+    "Puncak Anjasmoro 2",
+    -7.75367442,
+    112.50733928,
+    2278
+   ],
+   [
+    "Puncak Argowayang",
+    -7.77297366,
+    112.43015436,
+    2173
+   ]
+  ],
+  "kb": 77
+ },
+ "argopuro": {
+  "segmen": 9,
+  "via": [
+   [
+    "Baderan",
+    27.56,
+    2756,
+    768,
+    3079,
+    3
+   ],
+   [
+    "Bremi",
+    14.73,
+    1843,
+    963,
+    2493,
+    7
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 20,
+  "total_km": 45.4,
+  "basecamp": [
+   "Pos Baderan",
+   "Start Bremi"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Rengganis",
+    -7.9655033,
+    113.57272896,
+    3036
+   ]
+  ],
+  "kb": 28
+ },
+ "arjuno": {
+  "segmen": 45,
+  "via": [
+   [
+    "Cangar",
+    8.26,
+    1437,
+    2062,
+    3331,
+    23
+   ],
+   [
+    "Lawang",
+    10.01,
+    2433,
+    910,
+    3327,
+    6
+   ],
+   [
+    "Tambaksari (Purwosari)",
+    9.94,
+    2236,
+    879,
+    3092,
+    1
+   ],
+   [
+    "Tretes",
+    7.74,
+    1591,
+    801,
+    2375,
+    2
+   ]
+  ],
+  "tanpa_via": 13,
+  "waypoint": 57,
+  "total_km": 83.9,
+  "basecamp": [
+   "Gerbang Via Lawang",
+   "Pintu Rimba Via Cangar",
+   "Pos 1 Via Cangar",
+   "Pos Ijin Lawang",
+   "Pos Ijin Tretes",
+   "Purwosari Tambaksari"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Barat",
+    -7.76542492,
+    112.58993899,
+    3324
+   ],
+   [
+    "Puncak Ogal Agil",
+    -7.7648149,
+    112.5927615,
+    3321
+   ],
+   [
+    "Puncak Welirang",
+    -7.73140797,
+    112.57447581,
+    3138
+   ]
+  ],
+  "kb": 76
+ },
+ "bisma": {
+  "segmen": 3,
+  "via": [
+   [
+    "Sikunang",
+    3.42,
+    333,
+    2056,
+    2351,
+    1
+   ],
+   [
+    "Ngandam",
+    2.56,
+    522,
+    1856,
+    2346,
+    1
+   ],
+   [
+    "Silandak",
+    4.21,
+    1088,
+    1207,
+    2296,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 15,
+  "total_km": 10.2,
+  "basecamp": [
+   "Basecamp Ngandam",
+   "Basecamp Silandak",
+   "Start Sikunang"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Indraprasta",
+    -7.23914274,
+    109.888764,
+    2351
+   ],
+   [
+    "Puncak Bendera",
+    -7.23775981,
+    109.89418717,
+    2320
+   ],
+   [
+    "Puncak Hastinapura",
+    -7.24719523,
+    109.88835362,
+    2295
+   ]
+  ],
+  "kb": 23
+ },
+ "bukittunggul": {
+  "segmen": 1,
+  "via": [
+   [
+    "Pasir Angkling (Suntenjaya)",
+    2.89,
+    778,
+    1431,
+    2210,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 3,
+  "total_km": 2.9,
+  "basecamp": [
+   "Start Pasir Angkling"
+  ],
+  "puncak_wpt": [],
+  "kb": 7
+ },
+ "burangrang": {
+  "segmen": 1,
+  "via": [
+   [
+    "Legok Haji",
+    5.94,
+    920,
+    1223,
+    2054,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 10,
+  "total_km": 5.9,
+  "basecamp": [
+   "Pintu Rimba",
+   "Start Legok Haji"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Barat",
+    -6.77415356,
+    107.55567793,
+    2054
+   ],
+   [
+    "Puncak Timur",
+    -6.77329458,
+    107.561271,
+    2044
+   ]
+  ],
+  "kb": 9
+ },
+ "kawibutak": {
+  "segmen": 15,
+  "via": [
+   [
+    "Kraton Kawi",
+    9.01,
+    1943,
+    1161,
+    2858,
+    3
+   ],
+   [
+    "Wukir (Sirah Kencong)",
+    4.02,
+    1414,
+    1439,
+    2854,
+    3
+   ],
+   [
+    "Panderman",
+    9.44,
+    1465,
+    1441,
+    2849,
+    7
+   ],
+   [
+    "Mrinci",
+    5.67,
+    1162,
+    1041,
+    2168,
+    1
+   ]
+  ],
+  "tanpa_via": 2,
+  "waypoint": 54,
+  "total_km": 45.8,
+  "basecamp": [
+   "Desa Mrinci",
+   "Kraton Kawi",
+   "Panderman",
+   "Parkir Area Sumber Pitu",
+   "Registrasi",
+   "Sirah Kencong 1085",
+   "Wukir Negoro"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Butak",
+    -7.95538299,
+    112.46513296,
+    2857
+   ],
+   [
+    "Puncak Kawi Selatan 2646",
+    -7.92316714,
+    112.45190808,
+    2635
+   ],
+   [
+    "Puncak Batu Tulis",
+    -7.9724701,
+    112.4767889,
+    2561
+   ],
+   [
+    "Pos 3 Puncak Pitrang",
+    -7.9753208,
+    112.4768401,
+    2542
+   ]
+  ],
+  "kb": 49
+ },
+ "ciremai": {
+  "segmen": 10,
+  "via": [
+   [
+    "Linggarjati",
+    7.47,
+    2298,
+    797,
+    3056,
+    3
+   ],
+   [
+    "Apuy",
+    5.8,
+    1612,
+    1436,
+    3039,
+    2
+   ],
+   [
+    "Palutungan",
+    8.34,
+    1851,
+    1184,
+    3039,
+    4
+   ]
+  ],
+  "tanpa_via": 2,
+  "waypoint": 43,
+  "total_km": 32.3,
+  "basecamp": [
+   "Basecamp Apuy",
+   "Basecamp Cibunar",
+   "Basecamp Palutungan",
+   "Basecamp Trisakti Sadarehe",
+   "Gerbang Palutungan",
+   "Start Cibuluh",
+   "Start Linggarjati"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Ceremai",
+    -6.89292261,
+    108.40730603,
+    3055
+   ],
+   [
+    "Puncak Selatan",
+    -6.89737332,
+    108.40895475,
+    3039
+   ],
+   [
+    "Puncak Panglogokan",
+    -6.89439381,
+    108.41186025,
+    3000
+   ]
+  ],
+  "kb": 39
+ },
+ "cikuray": {
+  "segmen": 3,
+  "via": [
+   [
+    "Pemancar (Cilawu)",
+    3.53,
+    1291,
+    1512,
+    2803,
+    1
+   ],
+   [
+    "Ramalayan",
+    4.37,
+    1440,
+    1357,
+    2797,
+    1
+   ],
+   [
+    "Carik",
+    4.58,
+    1282,
+    1515,
+    2797,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 20,
+  "total_km": 12.5,
+  "basecamp": [
+   "Pintu Rimba",
+   "Pospemancar Cilawu",
+   "Start Carik",
+   "Start Ramalayan"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Cikuray",
+    -7.32257537,
+    107.85979869,
+    2808
+   ]
+  ],
+  "kb": 16
+ },
+ "galunggung": {
+  "segmen": 4,
+  "via": [
+   [
+    "Telaga Bodas",
+    5.14,
+    529,
+    1736,
+    2236,
+    1
+   ],
+   [
+    "Sagara",
+    4.14,
+    935,
+    1271,
+    2196,
+    2
+   ],
+   [
+    "Dindingsari",
+    6.74,
+    1332,
+    805,
+    2023,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 23,
+  "total_km": 18.0,
+  "basecamp": [
+   "Basecamp Dindingsari",
+   "Basecamp Sagara",
+   "Pintu Rimba",
+   "Start Sagara",
+   "Start Telagabodas"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Beauticanar",
+    -7.23454066,
+    108.06848276,
+    2231
+   ],
+   [
+    "Puncak Sagara",
+    -7.22194827,
+    108.05803933,
+    2155
+   ],
+   [
+    "Puncak Dindingsari",
+    -7.25281832,
+    108.05855063,
+    2018
+   ]
+  ],
+  "kb": 27
+ },
+ "gede": {
+  "segmen": 14,
+  "via": [
+   [
+    "Cibodas",
+    9.35,
+    1711,
+    1359,
+    3020,
+    4
+   ],
+   [
+    "Gunung Putri",
+    6.4,
+    1211,
+    1538,
+    2747,
+    2
+   ],
+   [
+    "Selabintana",
+    8.83,
+    1685,
+    1137,
+    2734,
+    4
+   ]
+  ],
+  "tanpa_via": 4,
+  "waypoint": 36,
+  "total_km": 46.7,
+  "basecamp": [
+   "Gerbang Mandalawangi",
+   "Gerbang Selabintana",
+   "Pos Registrasi",
+   "Start Gunung Putri"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Pangrango",
+    -6.77041054,
+    106.96514368,
+    3016
+   ],
+   [
+    "Puncak Gede",
+    -6.78983644,
+    106.98316528,
+    2948
+   ]
+  ],
+  "kb": 45
+ },
+ "guntur": {
+  "segmen": 10,
+  "via": [
+   [
+    "Cibeureum",
+    3.83,
+    669,
+    1584,
+    2243,
+    8
+   ],
+   [
+    "Citiis",
+    6.67,
+    1516,
+    804,
+    2243,
+    8
+   ],
+   [
+    "Tanjung Karya",
+    6.48,
+    1023,
+    1057,
+    2075,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 10,
+  "total_km": 18.2,
+  "basecamp": [
+   "Cibeureum",
+   "Citiis",
+   "Tanjung Karya"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Guntur",
+    -7.14265675,
+    107.84123371,
+    2243
+   ],
+   [
+    "Puncak",
+    -7.14475378,
+    107.84413237,
+    2195
+   ],
+   [
+    "Puncak",
+    -7.14948235,
+    107.84583868,
+    2131
+   ]
+  ],
+  "kb": 28
+ },
+ "halimun": {
+  "segmen": 4,
+  "via": [
+   [
+    "Nirmala",
+    5.93,
+    626,
+    1252,
+    1807,
+    1
+   ],
+   [
+    "Sinaresmi",
+    17.45,
+    1593,
+    992,
+    1629,
+    1
+   ],
+   [
+    "Malasari",
+    41.25,
+    1586,
+    1045,
+    1371,
+    2
+   ],
+   [
+    "Pangguyang",
+    2.53,
+    608,
+    731,
+    1339,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 36,
+  "total_km": 67.2,
+  "basecamp": [
+   "Pintu Rimba"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Halimun Salak",
+    -6.71120748,
+    106.45173107,
+    1909
+   ],
+   [
+    "Puncak Halimun Selatan",
+    -6.83055597,
+    106.55543609,
+    1755
+   ]
+  ],
+  "kb": 37
+ },
+ "ijen": {
+  "segmen": 15,
+  "via": [
+   [
+    "Merapi Ungup-ungup",
+    2.5,
+    548,
+    2339,
+    2794,
+    10
+   ],
+   [
+    "Ranti",
+    3.32,
+    804,
+    1871,
+    2615,
+    12
+   ],
+   [
+    "Paltuding",
+    3.32,
+    525,
+    1867,
+    2379,
+    12
+   ]
+  ],
+  "tanpa_via": 1,
+  "waypoint": 26,
+  "total_km": 15.9,
+  "basecamp": [
+   "Camping Ground Paltuding",
+   "Gerbang Paltuding",
+   "Lesehan Paltuding",
+   "Parkir Paltuding",
+   "Start Merapi 1",
+   "Start Merapi 2",
+   "Start Ranti"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Ijen Merapi",
+    -8.06315616,
+    114.26214879,
+    2787
+   ],
+   [
+    "Puncak Ranti",
+    -8.099355,
+    114.21411261,
+    2615
+   ]
+  ],
+  "kb": 29
+ },
+ "kelud": {
+  "segmen": 2,
+  "via": [
+   [
+    "Tulungrejo",
+    8.54,
+    1119,
+    652,
+    1554,
+    1
+   ]
+  ],
+  "tanpa_via": 1,
+  "waypoint": 15,
+  "total_km": 10.2,
+  "basecamp": [
+   "Start kawah kelut"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Mahesosuro",
+    -7.93495042,
+    112.31388638,
+    1672
+   ],
+   [
+    "Puncakan",
+    -7.94360147,
+    112.31022885,
+    1473
+   ]
+  ],
+  "kb": 12
+ },
+ "kembang": {
+  "segmen": 4,
+  "via": [
+   [
+    "Lengkong",
+    3.95,
+    956,
+    1376,
+    2334,
+    3
+   ],
+   [
+    "Blembem",
+    5.67,
+    989,
+    1337,
+    2323,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 14,
+  "total_km": 10.4,
+  "basecamp": [
+   "Basecamp Blembem",
+   "Basecamp Lengkong",
+   "Pos 1 Gerbang Ndeles"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Gunung Kembang",
+    -7.31488497,
+    109.97835296,
+    2324
+   ]
+  ],
+  "kb": 20
+ },
+ "kendang": {
+  "segmen": 3,
+  "via": [
+   [
+    "Neglawangi",
+    5.34,
+    817,
+    1799,
+    2611,
+    2
+   ]
+  ],
+  "tanpa_via": 1,
+  "waypoint": 12,
+  "total_km": 9.0,
+  "basecamp": [
+   "Desa Neglawangi"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak",
+    -7.24528332,
+    107.70849268,
+    2611
+   ],
+   [
+    "Puncak",
+    -7.24085047,
+    107.70716364,
+    2601
+   ]
+  ],
+  "kb": 11
+ },
+ "lawu": {
+  "segmen": 12,
+  "via": [
+   [
+    "Cemoro Kandang",
+    8.94,
+    1551,
+    1913,
+    3253,
+    1
+   ],
+   [
+    "Singolangu",
+    10.19,
+    2053,
+    1313,
+    3253,
+    1
+   ],
+   [
+    "Candi Cetho",
+    7.85,
+    1675,
+    1514,
+    3163,
+    5
+   ],
+   [
+    "Jogorogo",
+    12.18,
+    2370,
+    814,
+    3163,
+    4
+   ],
+   [
+    "Cemoro Sewu",
+    4.75,
+    1257,
+    1907,
+    3158,
+    1
+   ],
+   [
+    "Tahura",
+    7.26,
+    1890,
+    1253,
+    3136,
+    1
+   ],
+   [
+    "Babar",
+    7.7,
+    1567,
+    1282,
+    2822,
+    6
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 72,
+  "total_km": 58.3,
+  "basecamp": [
+   "Basecamp Babar",
+   "Basecamp Cemoro Kandang",
+   "Basecamp Cemoro Sewu",
+   "Basecamp Jogorogo",
+   "Basecamp Singolangu",
+   "Candi Kethek",
+   "Pos Candi Kethek",
+   "Tahura"
+  ],
+  "puncak_wpt": [],
+  "kb": 79
+ },
+ "wilis": {
+  "segmen": 7,
+  "via": [
+   [
+    "Jurang Watu",
+    2.86,
+    1105,
+    1235,
+    2344,
+    1
+   ],
+   [
+    "Sawahan",
+    15.7,
+    970,
+    648,
+    1484,
+    5
+   ],
+   [
+    "Kare",
+    12.19,
+    706,
+    656,
+    1239,
+    2
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 56,
+  "total_km": 45.5,
+  "basecamp": [
+   "Rumah Parkir",
+   "gerbang",
+   "gerbang1",
+   "p3an parkir"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak 11",
+    -7.79890459,
+    111.75062517,
+    2348
+   ]
+  ],
+  "kb": 40
+ },
+ "manglayang": {
+  "segmen": 3,
+  "via": [
+   [
+    "Barubeureum",
+    2.81,
+    651,
+    1171,
+    1828,
+    1
+   ],
+   [
+    "Batu Kuda",
+    1.92,
+    673,
+    1154,
+    1827,
+    1
+   ],
+   [
+    "Curug Cilengkrang",
+    1.65,
+    395,
+    1049,
+    1438,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 7,
+  "total_km": 6.4,
+  "basecamp": [
+   "Baru Beureum",
+   "Curug Cilengkrang",
+   "Start Batu Kuda"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak",
+    -6.87784986,
+    107.74385861,
+    1828
+   ],
+   [
+    "Puncak Timur",
+    -6.88193017,
+    107.74849649,
+    1636
+   ]
+  ],
+  "kb": 7
+ },
+ "merapi": {
+  "segmen": 7,
+  "via": [
+   [
+    "Selo",
+    3.48,
+    1111,
+    1782,
+    2891,
+    6
+   ],
+   [
+    "Babadan",
+    7.58,
+    1747,
+    1163,
+    2891,
+    3
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 17,
+  "total_km": 12.0,
+  "basecamp": [
+   "Basecamp Babadan",
+   "Basecamp Selo (Close)",
+   "Basecamp Selo(New)"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Garuda",
+    -7.54034149,
+    110.44649843,
+    2908
+   ],
+   [
+    "Puncak Merapi",
+    -7.53972424,
+    110.44696162,
+    2890
+   ]
+  ],
+  "kb": 20
+ },
+ "merbabu": {
+  "segmen": 11,
+  "via": [
+   [
+    "Grenden",
+    7.7,
+    1759,
+    1405,
+    3136,
+    2
+   ],
+   [
+    "Selo",
+    5.76,
+    1337,
+    1823,
+    3135,
+    3
+   ],
+   [
+    "Wekas",
+    5.4,
+    1367,
+    1779,
+    3132,
+    3
+   ],
+   [
+    "Swanting",
+    5.17,
+    1697,
+    1349,
+    3046,
+    1
+   ],
+   [
+    "Thekelan",
+    5.4,
+    1323,
+    1652,
+    2871,
+    1
+   ],
+   [
+    "Cuntel",
+    4.24,
+    1186,
+    1662,
+    2849,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 61,
+  "total_km": 37.1,
+  "basecamp": [
+   "Basecamp Cuntel",
+   "Basecamp Grenden",
+   "Basecamp Selo",
+   "Basecamp Swanting",
+   "Basecamp Thekelan",
+   "Basecamp Wekas",
+   "Parkir",
+   "Pintu Rimba"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Triangulasi",
+    -7.45422908,
+    110.43972401,
+    3134
+   ],
+   [
+    "Puncak Syarief",
+    -7.44972188,
+    110.44277133,
+    3112
+   ]
+  ],
+  "kb": 58
+ },
+ "papandayan": {
+  "segmen": 17,
+  "via": [
+   [
+    "Cileuleuy",
+    8.89,
+    849,
+    1709,
+    2544,
+    8
+   ],
+   [
+    "Cibatarua",
+    17.06,
+    979,
+    1699,
+    2544,
+    10
+   ],
+   [
+    "Cisurupan",
+    11.03,
+    1167,
+    1225,
+    2380,
+    13
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 25,
+  "total_km": 44.1,
+  "basecamp": [
+   "Cibatarua",
+   "Cileuleuy 1740",
+   "Cisurupan",
+   "Desa Cibatarua",
+   "Jungle Entry Point"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Malang",
+    -7.32896506,
+    107.71584545,
+    2664
+   ],
+   [
+    "Puncak 2623",
+    -7.32493772,
+    107.73666258,
+    2633
+   ]
+  ],
+  "kb": 42
+ },
+ "patuha": {
+  "segmen": 9,
+  "via": [
+   [
+    "Cipanganten",
+    4.6,
+    635,
+    1854,
+    2417,
+    6
+   ]
+  ],
+  "tanpa_via": 3,
+  "waypoint": 7,
+  "total_km": 9.8,
+  "basecamp": [
+   "Cipanganten"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Patuha",
+    -7.16242729,
+    107.39921579,
+    2418
+   ],
+   [
+    "Puncak Utara",
+    -7.15974751,
+    107.40103642,
+    2412
+   ],
+   [
+    "Puncak Sunan Ibu",
+    -7.16850157,
+    107.4005641,
+    2309
+   ]
+  ],
+  "kb": 13
+ },
+ "malabar": {
+  "segmen": 13,
+  "via": [
+   [
+    "Cinyiruan",
+    5.67,
+    781,
+    1576,
+    2343,
+    7
+   ],
+   [
+    "Puntang",
+    3.7,
+    933,
+    1255,
+    2181,
+    6
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 36,
+  "total_km": 19.4,
+  "basecamp": [
+   "Basecamp PGPI",
+   "Gerbang"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Besar",
+    -7.15143442,
+    107.6251173,
+    2343
+   ],
+   [
+    "Puncak Haruman",
+    -7.13470238,
+    107.60998445,
+    2122
+   ],
+   [
+    "Puncak Batukereta",
+    -7.11543725,
+    107.6145753,
+    1891
+   ],
+   [
+    "Start hiking Puncak Besar",
+    -7.17313006,
+    107.60096426,
+    1576
+   ]
+  ],
+  "kb": 28
+ },
+ "penanggungan": {
+  "segmen": 16,
+  "via": [
+   [
+    "Jolotundo",
+    4.74,
+    1105,
+    549,
+    1644,
+    8
+   ],
+   [
+    "Tamiajeng",
+    4.83,
+    999,
+    678,
+    1641,
+    3
+   ],
+   [
+    "Genting",
+    3.25,
+    767,
+    375,
+    1143,
+    4
+   ]
+  ],
+  "tanpa_via": 3,
+  "waypoint": 35,
+  "total_km": 26.9,
+  "basecamp": [
+   "Pintu Rimba",
+   "Start Genting",
+   "Start Jolotundo",
+   "Start Tamiajeng"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Penanggungan",
+    -7.61575833,
+    112.6200281,
+    1642
+   ],
+   [
+    "Puncak Bengkel",
+    -7.60875751,
+    112.60780117,
+    1233
+   ]
+  ],
+  "kb": 36
+ },
+ "prau": {
+  "segmen": 10,
+  "via": [
+   [
+    "Dieng",
+    3.45,
+    466,
+    2116,
+    2578,
+    3
+   ],
+   [
+    "Wates",
+    4.84,
+    886,
+    1678,
+    2564,
+    3
+   ],
+   [
+    "Patakbanteng",
+    1.9,
+    576,
+    1983,
+    2559,
+    3
+   ],
+   [
+    "Kalilembu",
+    2.82,
+    463,
+    2064,
+    2517,
+    1
+   ],
+   [
+    "Dwarawati",
+    1.17,
+    275,
+    2124,
+    2400,
+    1
+   ],
+   [
+    "Igirmranak",
+    2.6,
+    640,
+    1748,
+    2393,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 28,
+  "total_km": 19.7,
+  "basecamp": [
+   "Basecamp Dieng",
+   "Basecamp Dwarawati",
+   "Basecamp Igirmranak",
+   "Basecamp Kalilembu",
+   "Basecamp Patakbanteng",
+   "Basecamp Wates"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak",
+    -7.197283,
+    109.9322261,
+    2593
+   ],
+   [
+    "Puncak",
+    -7.1911971,
+    109.9275693,
+    2574
+   ]
+  ],
+  "kb": 45
+ },
+ "rakutak": {
+  "segmen": 6,
+  "via": [
+   [
+    "Sukarame",
+    4.95,
+    990,
+    967,
+    1943,
+    4
+   ]
+  ],
+  "tanpa_via": 2,
+  "waypoint": 16,
+  "total_km": 12.6,
+  "basecamp": [
+   "Basecamp Sukarame"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Rakutak",
+    -7.14788376,
+    107.73444657,
+    1941
+   ],
+   [
+    "Puncak 2",
+    -7.1469517,
+    107.7278299,
+    1896
+   ],
+   [
+    "Puncak 1",
+    -7.14777413,
+    107.72390004,
+    1835
+   ],
+   [
+    "Puncak Barat",
+    -7.14702479,
+    107.71732218,
+    1563
+   ]
+  ],
+  "kb": 13
+ },
+ "raung": {
+  "segmen": 7,
+  "via": [
+   [
+    "Kalibaru",
+    18.18,
+    2778,
+    564,
+    3259,
+    4
+   ]
+  ],
+  "tanpa_via": 3,
+  "waypoint": 28,
+  "total_km": 44.4,
+  "basecamp": [
+   "Basecamp Kalibaru",
+   "Basecamp Sumberwringin",
+   "Pondok Motor"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Bendera 3139",
+    -8.132087,
+    114.04301802,
+    3078
+   ],
+   [
+    "Puncak 17",
+    -8.12990502,
+    114.04362998,
+    3062
+   ]
+  ],
+  "kb": 23
+ },
+ "salak": {
+  "segmen": 12,
+  "via": [
+   [
+    "Cidahu",
+    6.49,
+    1150,
+    1112,
+    2210,
+    4
+   ],
+   [
+    "Ciapus",
+    7.72,
+    1806,
+    760,
+    2210,
+    3
+   ],
+   [
+    "Pasir Reungit",
+    10.51,
+    1334,
+    1032,
+    2210,
+    3
+   ],
+   [
+    "Cimelati",
+    6.21,
+    1454,
+    780,
+    2209,
+    2
+   ]
+  ],
+  "tanpa_via": 1,
+  "waypoint": 38,
+  "total_km": 33.7,
+  "basecamp": [
+   "Gerbang Cidahu",
+   "Gerbang Kancil Start Cidahu",
+   "Start Cihapus",
+   "Start Cimelati",
+   "Start Pasir Reungit"
+  ],
+  "puncak_wpt": [],
+  "kb": 47
+ },
+ "semeru": {
+  "segmen": 5,
+  "via": [
+   [
+    "Ranu Pani",
+    18.37,
+    2149,
+    2116,
+    3673,
+    5
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 17,
+  "total_km": 20.5,
+  "basecamp": [
+   "Basecamp Ranupane"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Semeru",
+    -8.1079216,
+    112.9223621,
+    3664
+   ]
+  ],
+  "kb": 19
+ },
+ "sindoro": {
+  "segmen": 8,
+  "via": [
+   [
+    "Sigedang",
+    5.62,
+    1350,
+    1803,
+    3144,
+    4
+   ],
+   [
+    "Bansari",
+    7.98,
+    2075,
+    1068,
+    3140,
+    2
+   ],
+   [
+    "Ndoro Arum (Garung)",
+    4.89,
+    1622,
+    1511,
+    3133,
+    2
+   ],
+   [
+    "Alang-alang Sewu",
+    7.67,
+    1796,
+    1338,
+    3132,
+    1
+   ],
+   [
+    "Kledung",
+    7.88,
+    1734,
+    1394,
+    3132,
+    1
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 54,
+  "total_km": 36.3,
+  "basecamp": [
+   "Basecamp Alang Alang Sewu",
+   "Basecamp Bansari",
+   "Basecamp Bedakah",
+   "Basecamp Kalitengah",
+   "Basecamp Kledung",
+   "Basecamp Ndoroarum Garung",
+   "Basecamp Sigedang",
+   "Gerbang Bedakah",
+   "Pintu Rimba Kalitengah"
+  ],
+  "puncak_wpt": [],
+  "kb": 53
+ },
+ "slamet": {
+  "segmen": 5,
+  "via": [
+   [
+    "Bambangan",
+    6.76,
+    1981,
+    1466,
+    3423,
+    1
+   ],
+   [
+    "Baturaden",
+    12.7,
+    2806,
+    654,
+    3410,
+    1
+   ],
+   [
+    "Guci",
+    9.24,
+    2142,
+    1260,
+    3390,
+    1
+   ],
+   [
+    "Kaliwadas",
+    8.81,
+    1161,
+    1758,
+    2861,
+    1
+   ]
+  ],
+  "tanpa_via": 1,
+  "waypoint": 39,
+  "total_km": 40.0,
+  "basecamp": [
+   "Basecamp Bambangan",
+   "Basecamp Baturaden",
+   "Basecamp Gupala Guci",
+   "Basecamp Kaliwadas",
+   "Basecamp Kompak Guci",
+   "Gerbang"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Slamet",
+    -7.23949671,
+    109.21839237,
+    3393
+   ]
+  ],
+  "kb": 45
+ },
+ "sumbing": {
+  "segmen": 19,
+  "via": [
+   [
+    "Lamuk",
+    8.15,
+    2109,
+    1242,
+    3351,
+    10
+   ],
+   [
+    "Kaliangkrik",
+    6.58,
+    1613,
+    1701,
+    3304,
+    11
+   ],
+   [
+    "Pagergunung",
+    6.38,
+    2040,
+    1259,
+    3281,
+    10
+   ],
+   [
+    "Garung",
+    6.39,
+    1835,
+    1445,
+    3280,
+    2
+   ],
+   [
+    "Banaran",
+    9.11,
+    2256,
+    1101,
+    3248,
+    11
+   ],
+   [
+    "Mangli",
+    5.55,
+    1375,
+    1646,
+    2884,
+    2
+   ]
+  ],
+  "tanpa_via": 1,
+  "waypoint": 45,
+  "total_km": 51.3,
+  "basecamp": [
+   "Basecamp Banaran",
+   "Basecamp Garung",
+   "Basecamp Kaliangkrik Adipuro",
+   "Basecamp Lamuk, Kalijajar",
+   "Basecamp Pagergunung",
+   "Start Mangli"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Rajawali",
+    -7.38331,
+    110.07126,
+    3338
+   ],
+   [
+    "Puncak Sejati",
+    -7.38442141,
+    110.07740719,
+    3301
+   ],
+   [
+    "Puncak Kepala Singa",
+    -7.37936997,
+    110.07202903,
+    3286
+   ],
+   [
+    "Puncak Segoro Banjaran",
+    -7.383589,
+    110.07812996,
+    3261
+   ]
+  ],
+  "kb": 68
+ },
+ "tangkuban": {
+  "segmen": 13,
+  "via": [
+   [
+    "Situ Lembang",
+    7.31,
+    532,
+    1577,
+    2080,
+    2
+   ],
+   [
+    "Jayagiri",
+    7.3,
+    778,
+    1323,
+    2074,
+    4
+   ],
+   [
+    "Sukawana",
+    4.98,
+    555,
+    1513,
+    2037,
+    2
+   ]
+  ],
+  "tanpa_via": 5,
+  "waypoint": 17,
+  "total_km": 29.7,
+  "basecamp": [
+   "Parkir Kawah Domas",
+   "Start Jayagiri",
+   "Start Situ Lembang",
+   "Sukawana"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak",
+    -6.75328447,
+    107.60593188,
+    2090
+   ],
+   [
+    "Puncak Jayagiri",
+    -6.7782483,
+    107.6215202,
+    1674
+   ]
+  ],
+  "kb": 30
+ },
+ "telomoyo": {
+  "segmen": 4,
+  "via": [
+   [
+    "Arsal",
+    1.68,
+    347,
+    1423,
+    1761,
+    4
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 10,
+  "total_km": 5.0,
+  "basecamp": [
+   "Basecamp Arsal"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Telomoyo",
+    -7.36106976,
+    110.39987762,
+    1876
+   ],
+   [
+    "Puncak Ismoyo",
+    -7.36538745,
+    110.40251548,
+    1760
+   ]
+  ],
+  "kb": 11
+ },
+ "ungaran": {
+  "segmen": 15,
+  "via": [
+   [
+    "Perantunan",
+    3.09,
+    770,
+    1276,
+    2036,
+    4
+   ],
+   [
+    "Gedong Songo",
+    4.5,
+    816,
+    1259,
+    2024,
+    4
+   ],
+   [
+    "Medini",
+    6.16,
+    1028,
+    1005,
+    2022,
+    7
+   ],
+   [
+    "Mawar",
+    2.91,
+    438,
+    1254,
+    1648,
+    2
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 24,
+  "total_km": 22.1,
+  "basecamp": [
+   "Basecamp Gedongsongo",
+   "Basecamp Mawar",
+   "Basecamp Perantunan",
+   "Pintu Gerbang",
+   "Pos Medini"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Botak",
+    -7.18717301,
+    110.345051,
+    2038
+   ],
+   [
+    "Puncak Banteng Raeders",
+    -7.18355999,
+    110.34833796,
+    2018
+   ],
+   [
+    "Puncak Bondolan",
+    -7.19265939,
+    110.346231,
+    1905
+   ]
+  ],
+  "kb": 38
+ },
+ "wayang": {
+  "segmen": 3,
+  "via": [
+   [
+    "Margamukti",
+    2.18,
+    463,
+    1761,
+    2192,
+    3
+   ]
+  ],
+  "tanpa_via": 0,
+  "waypoint": 6,
+  "total_km": 4.0,
+  "basecamp": [
+   "Parkir"
+  ],
+  "puncak_wpt": [
+   [
+    "Puncak Wayang",
+    -7.21091392,
+    107.64000339,
+    2189
+   ],
+   [
+    "Puncak Selatan",
+    -7.21252852,
+    107.63664795,
+    2188
+   ],
+   [
+    "Puncak Utara",
+    -7.20763114,
+    107.64034403,
+    2132
+   ]
+  ],
+  "kb": 5
+ }
+}
