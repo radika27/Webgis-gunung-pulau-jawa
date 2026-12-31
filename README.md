@@ -52,7 +52,7 @@ tools/bangun_data.py               katalog + Wikidata + foto → data/gunung.jso
 ## Sumber dan lisensi
 
 - Status gunung api: [MAGMA Indonesia – PVMBG, Badan Geologi](https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas)
-- Daftar jalur: [Astacala](https://astacala.org/bank-data) dan [trackgunung.blogspot.com](https://trackgunung.blogspot.com/)
+- Daftar jalur: [Astacala](https://astacala.org/bank-data), [trackgunung.blogspot.com](https://trackgunung.blogspot.com/), dan [Wikiloc](https://www.wikiloc.com/)
 - Elevasi: Copernicus DEM GLO-30 © DLR e.V. 2010–2014 dan © Airbus Defence and Space GmbH 2014–2018, disediakan di bawah program COPERNICUS oleh Uni Eropa dan ESA
 - Tinggi dan koordinat: Wikidata (CC0)
 - Foto: Wikimedia Commons. Fotografer dan lisensi tiap foto tercantum di dialog "Sumber & metodologi".
