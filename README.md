@@ -32,24 +32,6 @@ tools/olah_jalur.py                GPX Astacala → GeoJSON per via (+ elevasi C
 tools/bangun_data.py               katalog + Wikidata + foto → data/gunung.json
 ```
 
-## Menjalankan secara lokal
-
-```
-python -m http.server 8000
-```
-
-Lalu buka http://localhost:8000. Halaman tidak bisa dibuka langsung sebagai `file://` karena data dimuat lewat `fetch`.
-
-## Membangun ulang data
-
-```
-pip install rasterio pillow numpy
-python tools/olah_jalur.py <folder_gpx_astacala> <folder_kml_trackgunung>
-python tools/bangun_data.py <folder_wiki>
-```
-
-`olah_jalur.py` membaca DEM Copernicus GLO-30 langsung dari bucket AWS publik dan menyimpannya di cache `tools/.cache_dem.pkl`. Status MAGMA ada di `tools/katalog.py` (`TANGGAL_MAGMA`) dan harus diperbarui secara manual.
-
 ## Metodologi via
 
 1. Track GPX dipecah menjadi segmen. Segmen ganda dibuang, lalu geometri disederhanakan dengan Douglas–Peucker (±5 m).
