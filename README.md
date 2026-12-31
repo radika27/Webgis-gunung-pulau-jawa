@@ -39,16 +39,6 @@ tools/bangun_data.py               katalog + Wikidata + foto → data/gunung.jso
 3. Nama via dirapikan dengan alias manual per gunung. Via dengan panjang < 1 km atau kenaikan < 400 m dibuang. Segmen sisanya ditampilkan sebagai "jalur penghubung".
 4. Jarak dan total naik dihitung dari rute utama (basecamp → titik tertinggi) memakai elevasi DEM dengan ambang 5 m.
 
-## Keterbatasan
-
-- Jalur berasal dari rekaman GPS pendaki, bukan jalur resmi. Sebagian jalur bisa sudah ditutup atau dipindah.
-- Via resmi yang belum punya track di data: Sadarehe (Ciremai) dan Sumberwringin (Raung). Burangrang via Pintu Komando juga belum punya titik awal.
-- Status buka/tutup hanya tersedia untuk Gede–Pangrango (dari peta My Maps trackgunung).
-- 18 gunung belum punya foto berlisensi bebas: Rakutak, Kembang, Kencana, Lorokan, Pundak, Piramid, Karang, Aseupan, Parakasak, Sawal, Sagara, Karacak, Kerenceng, Pulosari, Sanggabuana, Tampomas, Ringgit, dan Baluran.
-- File 3MF/STL sudah diperiksa rapat dan ukurannya benar, tetapi belum dicoba di slicer atau printer sungguhan.
-- Belum ada peta Kawasan Rawan Bencana (KRB).
-- Status MAGMA adalah potret pada tanggal pengambilan, bukan data langsung.
-
 ## Sumber dan lisensi
 
 - Status gunung api: [MAGMA Indonesia – PVMBG, Badan Geologi](https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas)
